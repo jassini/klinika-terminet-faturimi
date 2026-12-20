@@ -121,7 +121,7 @@ sequenceDiagram
 
 ## 4. DeSCRIPTR
 
-**De – Dekompozimi.** Sistemi ka dy module: **Terminet** (anëtari 1) dhe **Faturimi** (anëtari 2). Pacientët, kyçja dhe lidhja me bazën janë pjesë e përbashkët, jo modul.
+**De – Dekompozimi.** Sistemi ka dy module: **Terminet** (Sharr Hadri) dhe **Faturimi** (Jasin Krasniqi). Pacientët, kyçja dhe lidhja me bazën janë pjesë e përbashkët, jo modul.
 
 ### 4.1 Moduli Terminet
 

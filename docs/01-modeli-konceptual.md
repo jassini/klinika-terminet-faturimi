@@ -132,8 +132,8 @@ classDiagram
 
 | Moduli | Anëtari | Konceptet |
 |---|---|---|
-| Terminet | _emri i anëtarit 1_ | Mjek, Specializim, OrarPune, Termin |
-| Faturimi | _emri i anëtarit 2_ | Sherbim, Fature, ZeFature, Pagese |
+| Terminet | Sharr Hadri | Mjek, Specializim, OrarPune, Termin |
+| Faturimi | Jasin Krasniqi | Sherbim, Fature, ZeFature, Pagese |
 | E përbashkët | i gjithë grupi | Person, Pacient |
 
 **Lidhja mes moduleve** është asociacioni `Termin – Fature`. Kur termini kalon në statusin "i kryer", moduli i Faturimit krijon faturën për të. Faturimi i merr të dhënat e terminit (pacientin dhe mjekun) nga moduli i Termineve.
